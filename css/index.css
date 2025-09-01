@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(../img/GehGeh.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h1 {
+    color: aliceblue;
+    background-color: black;
+    padding-left: 2%;
+}
+
+h2 {
+    position: sticky;
+    top: 2px;
+    padding-left: 82%;
+    background-color: blueviolet;
+}
+
+.box {
+    margin-top: 2%;
+    margin-left: 2%;
+    height: 370px;
+    width: 370px;
+    background-color: aqua;
+    background-image: url(../img/2cd9fd24aa3bd2c17e5c302d6b9b7cca.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    box-shadow: rgba(240, 46, 170, 0.4) 5px 5px, rgba(240, 46, 170, 0.3) 10px 10px, rgba(240, 46, 170, 0.2) 15px 15px, rgba(240, 46, 170, 0.1) 20px 20px, rgba(240, 46, 170, 0.05) 25px 25px inset;
+}
+
+.red {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+
+}
+
+.pink {
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+
+}
+
+.gray {
+    width: 100px;
+    height: 100px;
+    background-color: grey;
+}
+
+img {
+    height: 120px;
+    width: 100px;
+}
+
+.text {
+    margin-top: -17%;
+    width: 500px;
+    height: 30px;
+    color: white;
+    display: flex;
+    font-size: 22px;
+    flex-direction: column;
+    padding-left: 20%;
+}
+
+.text h3 {
+    padding-left: 23%;
+}
+
+
+
+.container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#b2{
+    background-image: url(../img/9ce5e836afb217055a1ea8934ecf58f2.jpg);
+}
